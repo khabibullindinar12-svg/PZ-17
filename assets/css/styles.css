@@ -8,7 +8,7 @@ html {
 
 body {
     margin: 0;
-    min-width: 1100px;
+
     color: #fff5e8;
     background: #1e1006;
     font-family: "Trebuchet MS", Arial, sans-serif;
@@ -119,14 +119,8 @@ h2 {
     font-weight: 900;
 }
 
-.hero h2 {
-    font-size: 40px;
-    letter-spacing: -.8px;
-}
 
-.hero h2 span {
-    color: #fff7e8;
-}
+
 
 .hero p {
     width: 390px;
@@ -183,10 +177,7 @@ h2 {
     font-weight: bold;
 }
 
-.section-title h2 {
-    margin: 14px 0 10px;
-    font-size: 30px;
-}
+
 
 .section-title p {
     color: #8a6f5a;
@@ -659,9 +650,6 @@ h4 {
     border-radius: 16px;
 }
 
-.news-wide img {
-    width: 360px;
-}
 
 .news-wide p {
     color: #a88b72;
@@ -685,10 +673,7 @@ h4 {
     margin: 0 0 35px;
 }
 
-.article-page h2 {
-    font-size: 38px;
-    margin: 20px 0;
-}
+
 
 .article-meta {
     color: #71553f;
@@ -774,24 +759,12 @@ h4 {
     margin-top: 20px;
 }
 
-.toast {
-    position: fixed;
-    bottom: 25px;
-    left: 45%;
-    background: #b64a09;
-    padding: 14px 30px;
-    border-radius: 8px;
-    display: none;
-}
 
-.hero-players {
-    height: 410px;
-    top: 8px;
-}
 
 .hero-players img {
     position: absolute;
     width: auto;
+    
 }
 
 .hero-back {
@@ -810,4 +783,107 @@ h4 {
     width: 300px;
     max-height: 300px;
     object-fit: contain;
+}
+
+
+
+
+/* Mobile font sizes: 150% */
+@media (max-device-width: 768px) {
+    body { font-size: 21px; }
+    .logo { font-size: 69px; }
+    .logo span { font-size: 12px; }
+    .nav a { font-size: 18px; }
+    .header-note { font-size: 15px; }
+    .eyebrow { font-size: 15px; }
+
+    .hero p { font-size: 19.5px; }
+    .orange { font-size: 19.5px; }
+    .pill { font-size: 15px; }
+
+    .section-title p { font-size: 16.5px; }
+    .tab { font-size: 19.5px; }
+    h4 { font-size: 25.5px; }
+    .store-preview h4 { font-size: 22.5px; }
+    .column-heading { font-size: 18px; }
+    .product-row { font-size: 18px; }
+    .product-price { font-size: 16.5px; }
+    .description-column h4 { font-size: 25.5px; }
+    .description-column ul { font-size: 18px; }
+    .term-label { font-size: 15px; }
+    .terms { font-size: 15px; }
+    .fineprint { font-size: 13.5px; }
+    .news-copy h4 { font-size: 27px; }
+    .news-copy p { font-size: 18px; }
+    .news-copy a,.text-link { font-size: 18px; }
+    .about p { font-size: 16.5px; }
+    .about a { font-size: 16.5px; }
+    .small-logo { font-size: 48px; }
+    .footer-links { font-size: 16.5px; }
+    .footer p { font-size: 13.5px; }
+    .rules-intro { font-size: 18px; }
+    .rule-heading { font-size: 19.5px; }
+    .rule-heading b { font-size: 27px; }
+    .rule-content { font-size: 18px; }
+    .bottom-help p { font-size: 18px; }
+    .reward-number { font-size: 16.5px; }
+    .reward-card p { font-size: 16.5px; }
+    .reward-banner p { font-size: 18px; }
+    .reward-banner a { font-size: 18px; }
+    .guide-step>span { font-size: 16.5px; }
+    .guide-step p { font-size: 18px; }
+    .guide-step a { font-size: 18px; }
+    .guide-note p { font-size: 18px; }
+    .news-wide p { font-size: 18px; }
+    .news-wide a { font-size: 18px; }
+    .breadcrumbs { font-size: 16.5px; }
+
+    .article-meta { font-size: 15px; }
+    .article-body { font-size: 21px; }
+    .article-body h4 { font-size: 33px; }
+    .article-bottom { font-size: 18px; }
+    .modal h2 { font-size: 39px; }
+    .modal p { font-size: 19.5px; }
+    .modal-close { font-size: 36px; }
+}
+
+/* Text contrast */
+.nav .nav-light {
+    color: #592600;
+    background: #fff7db;
+}
+.nav .nav-light:hover {
+    color: #592600;
+    background: #ffe5a3;
+}
+.header-note,
+.section-title p,
+.product-price,
+.term-label,
+.fineprint,
+.about p,
+.footer p {
+    color: #f0dcc8;
+}
+.tab,
+.terms span {
+    color: #f0dcc8;
+    background: #2b190d;
+}
+.tab:hover,
+.terms span:hover {
+    background: #482814;
+}
+.tab.active,
+.tab.active:hover,
+.terms .selected,
+.terms .selected:hover {
+    color: #241207;
+    background: #ffad33;
+}
+.product-row.chosen {
+    background: #482814;
+}
+.product-row.chosen:hover {
+    background: #55301b;
 }
